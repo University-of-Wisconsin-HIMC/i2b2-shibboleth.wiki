@@ -3,6 +3,9 @@
 **For best results with the i2b2-1.7 source code, use the VM image for i2b2 version 1.7.04, which runs CentOS.**<br>
 https://www.i2b2.org/software/download.html?d=365
 
+**If you prefer to build a test server on VirtualBox, convert the VMWare VM image using these instructions.**<br>
+http://www.howtogeek.com/125640/how-to-convert-virtual-machines-between-virtualbox-and-vmware/
+
 **Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**<br>
 `#uname -a`
 
