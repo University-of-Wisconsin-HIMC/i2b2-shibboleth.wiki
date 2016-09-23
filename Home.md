@@ -16,30 +16,27 @@ https://i2b2-uw.uwhealth.org/Shibboleth.sso/Metadata
 **Integration with Apache.**
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPApacheConfig
 
-_Update configuration in /etc/httpd/conf/httpd.conf_
+_Update configuration in /etc/httpd/conf/httpd.conf_<br>
+`#ServerName i2b2-uw.uwhealth.org:80`<br>
+`#UseCanonicalName On`<br>
+`#UseCanonicalPhysicalPort <--- ignore`<br>
 
-`#ServerName i2b2-uw.uwhealth.org:80`
-`#UseCanonicalName On`
-`#UseCanonicalPhysicalPort <--- ignore`
-
-_Upload XML Metadata.txt file_
+_Upload XML Metadata.txt file:_
 http://www.testshib.org/register.html
 
-_Configure Shibboleth XML_
-http://www.testshib.org/configure.html
+_Configure Shibboleth XML:_<br>
+http://www.testshib.org/configure.html<br>
 > Change Hostname based on {web-server} name > Click “Create Me” > Save as “shibboleth2.xml > move to /etc/shibboleth/shibboleth2.xml
 
 **NOTE: Services must be started in proper sequence**
 
-_Stop Services when using Shibboleth:_
-
+_Stop Services when using Shibboleth:_<br>
 `#service httpd stop`<br>
 `#service tomcat stop`<br>
 `#service jboss stop`<br>
 `#service shibd stop`<br>
 
-_Start Services when using Shibboleth:_
-
+_Start Services when using Shibboleth:_<br>
 `#service shibd start`<br>
 `#service jboss start`<br>
 `#service tomcat start`<br>
