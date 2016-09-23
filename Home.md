@@ -9,11 +9,14 @@ https://www.i2b2.org/software/download.html?d=365
 **Installing Shibboleth service provider on Linux:**
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLinuxRPMInstall
 
-_Download the XML Metadata.txt file:_<br>
-https://i2b2-uw.uwhealth.org/Shibboleth.sso/Metadata
+**Reference this if using the CentOS 6.5 image above:**<br>
+https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLinuxRH6
 
 **Integration with Apache:**<br>
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPApacheConfig
+
+_Download the XML Metadata.txt file:_<br>
+https://i2b2-uw.uwhealth.org/Shibboleth.sso/Metadata
 
 _Update configuration in /etc/httpd/conf/httpd.conf_<br>
 `#ServerName i2b2-uw.uwhealth.org:80`<br>
