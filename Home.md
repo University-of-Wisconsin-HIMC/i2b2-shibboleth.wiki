@@ -33,7 +33,7 @@ http://www.testshib.org/configure.html<br>
 * Save as shibboleth2.xml
 * move to /etc/shibboleth/shibboleth2.xml
 
-**NOTE: Services must be started in proper sequence**
+**NOTE: Services must be started in proper sequence because of dependencies**
 
 _Check the status of the Services when using Shibboleth:_<br>
 `#service httpd status`<br>
