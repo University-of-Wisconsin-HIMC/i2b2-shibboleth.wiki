@@ -6,19 +6,19 @@ https://www.i2b2.org/software/download.html?d=365
 **Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**<br>
 `#uname -a`
 
-**Installing Shibboleth service provider on Linux.**
+**Installing Shibboleth service provider on Linux:**
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLinuxRPMInstall
 
 _Download the XML Metadata.txt file:_<br>
 https://i2b2-uw.uwhealth.org/Shibboleth.sso/Metadata
 
-**Integration with Apache.**<br>
+**Integration with Apache:**<br>
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPApacheConfig
 
 _Update configuration in /etc/httpd/conf/httpd.conf_<br>
 `#ServerName i2b2-uw.uwhealth.org:80`<br>
 `#UseCanonicalName On`<br>
-`#UseCanonicalPhysicalPort <--- ignore`<br>
+`#UseCanonicalPhysicalPort <--- ignore, despite what documentation says`<br>
 
 _Upload XML Metadata.txt file:_<br>
 http://www.testshib.org/register.html
