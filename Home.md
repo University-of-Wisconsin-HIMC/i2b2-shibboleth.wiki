@@ -32,6 +32,12 @@ http://www.testshib.org/configure.html<br>
 
 **NOTE: Services must be started in proper sequence**
 
+_Check the status of the Services when using Shibboleth:_<br>
+`#service httpd stop`<br>
+`#service tomcat stop`<br>
+`#service jboss stop`<br>
+`#service shibd stop`<br>
+
 _Stop Services when using Shibboleth:_<br>
 `#service httpd stop`<br>
 `#service tomcat stop`<br>
