@@ -4,6 +4,7 @@
 https://www.i2b2.org/software/download.html?d=365
 
 **Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**
+
 `#uname -a`
 
 **Installing Shibboleth service provider on Linux.**
@@ -17,9 +18,10 @@ https://i2b2-uw.uwhealth.org/Shibboleth.sso/Metadata
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPApacheConfig
 
 _Update configuration in /etc/httpd/conf/httpd.conf_
-#ServerName i2b2-uw.uwhealth.org:80
-#UseCanonicalName On
-#UseCanonicalPhysicalPort <--- ignore
+
+`#ServerName i2b2-uw.uwhealth.org:80`
+`#UseCanonicalName On`
+`#UseCanonicalPhysicalPort <--- ignore`
 
 _Upload XML Metadata.txt file_
 http://www.testshib.org/register.html
@@ -31,16 +33,16 @@ http://www.testshib.org/configure.html
 **NOTE: Services must be started in proper sequence**
 
 _Stop Services when using Shibboleth:_
-service httpd stop
-service tomcat stop
-service jboss stop
-service shibd stop
+#service httpd stop
+#service tomcat stop
+#service jboss stop
+#service shibd stop
 
 _Start Services when using Shibboleth:_
-service shibd start
-service jboss start
-service tomcat start
-service httpd start
+#service shibd start
+#service jboss start
+#service tomcat start
+#service httpd start
 
 
 
