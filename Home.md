@@ -4,7 +4,7 @@
 https://www.i2b2.org/software/download.html?d=365
 
 **Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**
-#uname -a
+`#uname -a`
 
 **Installing Shibboleth service provider on Linux.**
 https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLinuxRPMInstall
