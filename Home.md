@@ -3,8 +3,7 @@
 **For best results with the i2b2-1.7 source code, use the VM image for i2b2 version 1.7.04, which runs CentOS.**<br>
 https://www.i2b2.org/software/download.html?d=365
 
-**Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**
-
+**Check the Operating System compatability.  This is necessary for the Shibboleth install on CentOS.**<br>
 `#uname -a`
 
 **Installing Shibboleth service provider on Linux.**
