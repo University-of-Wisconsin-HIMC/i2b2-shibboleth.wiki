@@ -33,16 +33,16 @@ http://www.testshib.org/configure.html
 **NOTE: Services must be started in proper sequence**
 
 _Stop Services when using Shibboleth:_
-#service httpd stop
-#service tomcat stop
-#service jboss stop
-#service shibd stop
+`#service httpd stop`
+`#service tomcat stop`
+`#service jboss stop`
+`#service shibd stop`
 
 _Start Services when using Shibboleth:_
-#service shibd start
-#service jboss start
-#service tomcat start
-#service httpd start
+`#service shibd start`
+`#service jboss start`
+`#service tomcat start`
+`#service httpd start`
 
 
 
