@@ -26,7 +26,10 @@ http://www.testshib.org/register.html
 
 _Configure Shibboleth XML:_<br>
 http://www.testshib.org/configure.html<br>
-> Change Hostname based on {web-server} name > Click “Create Me” > Save as “shibboleth2.xml > move to /etc/shibboleth/shibboleth2.xml
+* Change Hostname based on i2b2-uw.uwhealth.org name
+* Click “Create Me”
+* Save as “shibboleth2.xml
+* move to /etc/shibboleth/shibboleth2.xml
 
 **NOTE: Services must be started in proper sequence**
 
